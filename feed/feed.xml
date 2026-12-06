@@ -20,7 +20,11 @@
 		<content type="html">&lt;blockquote&gt;
 &lt;p&gt;This new release adds all the building blocks required to create a complete static website for an edition, in particular: multiple processing runs, auxiliary pages and profiles. No external site generator is needed to fill the gaps.&lt;/p&gt;
 &lt;/blockquote&gt;
-&lt;p&gt;The release also moves OPM closer to its other sibling, TEI Publisher, by inheriting some of its core concepts and technologies: they now share the same templating language, jinks-templates, using XPath at its core. We also adopted the concept of profiles, i.e. small reusable components and additional features that can be plugged into a website.&lt;/p&gt;
+&lt;p&gt;The release also moves &lt;a href=&quot;https://opm.e-editiones.org/&quot;&gt;OPM&lt;/a&gt; closer to its other sibling, &lt;a href=&quot;https://teipublisher.org/&quot;&gt;TEI Publisher&lt;/a&gt;, by inheriting some of its core concepts and technologies: they now share the same templating language, jinks-templates, using XPath at its core. We also adopted the concept of profiles, i.e. small reusable components and additional features that can be plugged into a website.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://opm.e-editiones.org/&quot;&gt;Documentation&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://pypi.org/project/open-processing-model/&quot;&gt;PyPi page&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
 &lt;p&gt;Watch the walkthrough below:&lt;/p&gt;
 &lt;iframe width=&quot;100%&quot; height=&quot;540&quot; src=&quot;https://www.youtube.com/embed/4kle5O1IaTQ&quot; title=&quot;OPM Release 0.11&quot; frameborder=&quot;0&quot; allow=&quot;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share&quot; referrerpolicy=&quot;strict-origin-when-cross-origin&quot; allowfullscreen=&quot;&quot;&gt;&lt;/iframe&gt;
 &lt;h2 id=&quot;why-still-not-1.0%3F&quot; tabindex=&quot;-1&quot;&gt;Why still not 1.0?&lt;/h2&gt;
