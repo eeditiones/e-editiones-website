@@ -12,7 +12,10 @@ coverImage: opm-0.11-thumbnail.png
 
 > This new release adds all the building blocks required to create a complete static website for an edition, in particular: multiple processing runs, auxiliary pages and profiles. No external site generator is needed to fill the gaps.
 
-The release also moves OPM closer to its other sibling, TEI Publisher, by inheriting some of its core concepts and technologies: they now share the same templating language, jinks-templates, using XPath at its core. We also adopted the concept of profiles, i.e. small reusable components and additional features that can be plugged into a website.
+The release also moves [OPM](https://opm.e-editiones.org) closer to its other sibling, [TEI Publisher](https://teipublisher.org), by inheriting some of its core concepts and technologies: they now share the same templating language, jinks-templates, using XPath at its core. We also adopted the concept of profiles, i.e. small reusable components and additional features that can be plugged into a website.
+
+* [Documentation](https://opm.e-editiones.org)
+* [PyPi page](https://pypi.org/project/open-processing-model/)
 
 Watch the walkthrough below:
 
