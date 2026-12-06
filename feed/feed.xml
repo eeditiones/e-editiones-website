@@ -5,12 +5,31 @@
 	
 	<link href="https://e-editiones.org/feed/feed.xml" rel="self"/>
 	<link href="https://e-editiones.org/"/>
-	<updated>2026-12-01T00:00:00Z</updated>
+	<updated>2026-12-06T00:00:00Z</updated>
 	<id>https://e-editiones.org/</id>
 	<author>
 		<name></name>
 		<email></email>
 	</author>
+	
+	<entry>
+		<title>OPM 0.11</title>
+		<link href="https://e-editiones.org/posts/opm-release-0.11/"/>
+		<updated>2026-12-06T00:00:00Z</updated>
+		<id>https://e-editiones.org/posts/opm-release-0.11/</id>
+		<content type="html">&lt;blockquote&gt;
+&lt;p&gt;This new release adds all the building blocks required to create a complete static website for an edition, in particular: multiple processing runs, auxiliary pages and profiles. No external site generator is needed to fill the gaps.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;The release also moves OPM closer to its other sibling, TEI Publisher, by inheriting some of its core concepts and technologies: they now share the same templating language, jinks-templates, using XPath at its core. We also adopted the concept of profiles, i.e. small reusable components and additional features that can be plugged into a website.&lt;/p&gt;
+&lt;p&gt;Watch the walkthrough below:&lt;/p&gt;
+&lt;iframe width=&quot;100%&quot; height=&quot;540&quot; src=&quot;https://www.youtube.com/embed/4kle5O1IaTQ&quot; title=&quot;OPM Release 0.11&quot; frameborder=&quot;0&quot; allow=&quot;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share&quot; referrerpolicy=&quot;strict-origin-when-cross-origin&quot; allowfullscreen=&quot;&quot;&gt;&lt;/iframe&gt;
+&lt;h2 id=&quot;why-still-not-1.0%3F&quot; tabindex=&quot;-1&quot;&gt;Why still not 1.0?&lt;/h2&gt;
+&lt;p&gt;There might be breaking changes before 1.0, mainly with respect to templates, page layouts and the newly introduced profiles. However, the core we consider stable and production ready. It&#39;s used on real-world projects, so give it a go!&lt;/p&gt;
+&lt;h2 id=&quot;support-e-editiones&quot; tabindex=&quot;-1&quot;&gt;Support e-editiones&lt;/h2&gt;
+&lt;p&gt;Remember: e-editiones is a non-profit association under Swiss law, recognised as serving the public benefit, with no commercial interests. As a consequence, we rely on membership to keep maintaining the software. Please consider &lt;a href=&quot;https://e-editiones.org/pages/how-to-become-a-member/&quot;&gt;becoming a member&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://e-editiones.org/join&quot;&gt;Join e-editiones&lt;/a&gt; and follow us on &lt;a href=&quot;https://social.e-editiones.org/@eeditiones&quot;&gt;Mastodon&lt;/a&gt;, &lt;a href=&quot;https://www.linkedin.com/company/e-editiones/&quot;&gt;LinkedIn&lt;/a&gt;, &lt;a href=&quot;https://bsky.app/profile/e-editiones.bsky.social&quot;&gt;BlueSky&lt;/a&gt; and &lt;a href=&quot;https://www.instagram.com/eeditiones/&quot;&gt;Instagram&lt;/a&gt; for updates.&lt;/p&gt;
+</content>
+	</entry>
 	
 	<entry>
 		<title>Grimm Tradalign – an alignment tool for multilingual corpora</title>
