@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Open Source – e-editiones</title>
+    <meta name="description" content="e-editiones – Society for Scholarly Digital Editions">
+    <meta name="theme-color" content="#303F2F">
+    <link rel="canonical" href="https://www.e-editiones.org/pages/open-source/">
+    <meta property="og:site_name" content="e-editiones">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Open Source">
+    <meta property="og:description" content="e-editiones – Society for Scholarly Digital Editions">
+    <meta property="og:url" content="https://www.e-editiones.org/pages/open-source/">
+    <meta property="og:image" content="https://www.e-editiones.org/img/sigmund-eTgMFFzroGc-unsplash.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Open Source">
+    <meta name="twitter:description" content="e-editiones – Society for Scholarly Digital Editions">
+    <meta name="twitter:image" content="https://www.e-editiones.org/img/sigmund-eTgMFFzroGc-unsplash.jpg">
+    
+<link rel="icon" href="/favicon.ico">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg"></link>
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    
+    <link href="/assets/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/css/bootstrap-icons.css">
+    <link rel="stylesheet" href="/assets/css/prism-base16-monokai.dark.css">
+    <link rel="stylesheet" href="/assets/css/prism-diff.css">
+    <link rel="stylesheet" href="/assets/css/index.css">
+    <link rel="alternate" href="/feed/feed.xml" type="application/atom+xml" title="e-editiones">
+    <link rel="alternate" href="/feed/feed.json" type="application/json" title="e-editiones">
+    
+    
+  </head>
+  <body>
+      <a class="skip-link" href="#main">Skip to main content</a>
+      
+<header>
+    
+
+
+<nav class="navbar navbar-expand-lg navbar-light">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="/" aria-label="e-editiones home"></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0"><li class="nav-item">
+        <a href="/" class="nav-link">Home</a>
+    </li><li class="nav-item dropdown">
+        <a class="dropdown-toggle nav-link"
+            data-bs-toggle="dropdown" href="#" role="button" aria-expanded="false">Who we are</a>
+        <ul class="dropdown-menu"><li class="nav-item">
+        <a href="/pages/short-introduction/" class="nav-link">Short introduction</a>
+    </li><li class="nav-item">
+        <a href="/pages/get-in-touch/" class="nav-link">Get in Touch</a>
+    </li><li class="nav-item">
+        <a href="/pages/code-of-conduct/" class="nav-link">Code of Conduct</a>
+    </li></ul>
+    </li><li class="nav-item dropdown">
+        <a class="dropdown-toggle nav-link"
+            data-bs-toggle="dropdown" href="#" role="button" aria-expanded="false">What we do</a>
+        <ul class="dropdown-menu"><li class="nav-item">
+        <a href="/pages/strategy/" class="nav-link">Strategy</a>
+    </li><li class="nav-item">
+        <a href="/pages/getting-started/" class="nav-link">Getting Started</a>
+    </li><li class="nav-item">
+        <a href="/pages/community-meetings/" class="nav-link">Community Meetings</a>
+    </li><li class="nav-item">
+        <a href="/pages/open-source/" class="nav-link active">Open Source</a>
+    </li></ul>
+    </li><li class="nav-item">
+        <a href="/posts/" class="nav-link">Posts</a>
+    </li><li class="nav-item">
+                    <a href="/map/" class="nav-link">Project Registry</a>
+                </li><li class="nav-item dropdown">
+        <a class="dropdown-toggle nav-link"
+            data-bs-toggle="dropdown" href="#" role="button" aria-expanded="false">Get Involved</a>
+        <ul class="dropdown-menu"><li class="nav-item">
+        <a href="/pages/how-to-become-a-member/" class="nav-link">Join e-editiones</a>
+    </li><li class="nav-item">
+        <a href="/pages/how-to-contribute/" class="nav-link">Contribute</a>
+    </li><li class="nav-item">
+        <a href="/donate/" class="nav-link">Donate</a>
+    </li></ul>
+    </li></ul>
+            <div class="icons d-flex justify-content-end">
+                <a href="https://social.e-editiones.org/@eeditiones" class="me-4" target="_blank" rel="noopener" aria-label="e-editiones on Mastodon"><i class="bi bi-mastodon"></i></a>
+                <a href="https://www.linkedin.com/company/e-editiones" class="me-4" target="_blank" rel="noopener" aria-label="e-editiones on LinkedIn"><i class="bi bi-linkedin"></i></a>
+                <a href="https://www.instagram.com/eeditiones/" class="me-4" target="_blank" rel="noopener" aria-label="e-editiones on Instagram"><i class="bi bi-instagram"></i></a>
+                <a href="https://github.com/eeditiones/e-editiones-website/blob/main/./pages/open-source.md" target="_blank" rel="noopener" aria-label="Page source on GitHub"><i class="bi bi-github"></i></a>
+            </div>
+        </div>
+    </div>
+</nav>
+
+</header>
+
+<main id="main" class="container tmpl-post">
+    
+    <div class="row gx-lg-5 gx-2">
+        <div class="col-lg-9 col-md-9">
+            <h1>Open Source</h1>
+            <p>The society promotes the use of <strong>open standards</strong> and <strong>open source software</strong> for digital editions. While digital editions may differ considerably in structure and content, there is great overlap in the basic technical functionality each edition must offer. Instead of reinventing the wheel, editions should be able to reuse existing building blocks in a modular way – achieving quick solutions at low cost, without being forced into a technical or scholarly corset.</p>
+<p>All software development supported by the society is for the benefit of the general public and is available for further use as open source. New building blocks are created in a generic way, so other editions can easily adapt them to their requirements.</p>
+<h2 id="our-projects" tabindex="-1">Our Projects</h2>
+<ul>
+<li>
+<p><strong><a href="https://teipublisher.com/">TEI Publisher</a></strong> – a toolbox for building digital editions, consistently based on TEI and related standards such as ODD and the TEI Processing Model. The entire user interface consists of small web components complying with W3C standards, which can be recombined and reassembled as needed.</p>
+</li>
+<li>
+<p><strong><a href="https://opm.e-editiones.org">Open Processing Model</a> (OPM)</strong> – a sibling of TEI Publisher, this project provides a pure Python implementation of the same underlying standard: the TEI Processing Model. Converts TEI and other XML such as DocBook or JATS into HTML, PDF (via Typst), EPUB, Word, Markdown or JSON on the command line. Can also be used to create static websites.</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/eeditiones/roaster">Roaster</a></strong> – an OpenAPI router for eXist-db, powering the APIs behind TEI Publisher and many edition projects.</p>
+</li>
+<li>
+<p><strong><a href="https://open-vsx.org/extension/e-editiones/oddity">ODDity</a></strong> – a Visual Studio Code extension for editing TEI ODD files visually. ODD files are at the core of TEI Publisher and OPM.</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/eeditiones/jinks-templates">Jinks Templates</a></strong> – an XML-friendly templating language, built for flexibility and performance. Used by TEI Publisher and (soon) OPM.</p>
+</li>
+<li>
+<p>Further tools and libraries maintained by the community can be found in the <a href="https://github.com/eeditiones">e-editiones GitHub organization</a>.</p>
+</li>
+</ul>
+<h2 id="how-we-work" tabindex="-1">How we work</h2>
+<p>Open source software cannot be created in isolation. It requires a constant exchange between developers and users who are familiar with the technical requirements of their respective edition projects. The society provides a stable and productive forum for this exchange and coordinates developments, so that existing funds and funding applications support sustainability from which all members derive long term benefits.</p>
+<p>If you would like to help, see how to <a href="/pages/how-to-contribute/" title="contribute">contribute</a> or <a href="/donate/" title="support e-editiones">support e-editiones</a> with a donation.</p>
+
+        </div>
+        
+        <aside class="col-lg-3 col-md-3">
+            <nav class="toc" >
+        <ul><li><a href="#our-projects">Our Projects</a></li><li><a href="#how-we-work">How we work</a></li></ul>
+      </nav>
+        </aside>
+        
+    </div>
+</main>
+
+<footer>
+    <div class="container py-4">
+        <div class="row gy-4">
+            <div class="col-md-4">
+                <a href="/" class="footer-logo" aria-label="e-editiones home">
+                    <img src="/img/e-editiones-logo-color-inverted.svg" alt="e-editiones logo" width="180" height="55" loading="lazy">
+                </a>
+                <p class="mt-2 mb-3">Society for Scholarly Digital Editions</p>
+                <div class="footer-social">
+                    <a href="https://social.e-editiones.org/@eeditiones" target="_blank" rel="noopener" aria-label="e-editiones on Mastodon"><i class="bi bi-mastodon"></i></a>
+                    <a href="https://www.linkedin.com/company/e-editiones" target="_blank" rel="noopener" aria-label="e-editiones on LinkedIn"><i class="bi bi-linkedin"></i></a>
+                    <a href="https://www.instagram.com/eeditiones/" target="_blank" rel="noopener" aria-label="e-editiones on Instagram"><i class="bi bi-instagram"></i></a>
+                    <a href="https://github.com/eeditiones" target="_blank" rel="noopener" aria-label="e-editiones on GitHub"><i class="bi bi-github"></i></a>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <h2>About us</h2>
+                <ul>
+                    <li><a href="/pages/members/">Members</a></li>
+                    <li><a href="/pages/board/">Board</a></li>
+                    <li><a href="/pages/statuten-des-vereins-e-editiones-german/">Statutes</a></li>
+                    <li><a href="/pages/how-to-become-a-member/">How to become a Member</a></li>
+                    <li><a href="/pages/meeting-minutes/">Meeting Minutes</a></li>
+                </ul>
+            </div>
+            <div class="col-md-4">
+                <h2>Contact</h2>
+                <address>
+                    e-editiones<br/>
+                    c/o Stadtarchiv der Ortsbürgergemeinde St.Gallen<br/>
+                    Notkerstrasse 22<br/>
+                    CH-9000 St. Gallen<br/>
+                    <a href="mailto:info@e-editiones.org">info@e-editiones.org</a>
+                </address>
+                <p class="mt-2 mb-0">IBAN: CH21 0900 0000 1549 5086 6<br/>
+                BIC: POFICHBEXXX | UID: CHE-474.398.996</p>
+            </div>
+        </div>
+        <div class="footer-bottom d-flex flex-wrap justify-content-between">
+            <span>© 2026 e-editiones – Society for Scholarly Digital Editions</span>
+            <span><a href="/pages/imprint/">Imprint</a> · <a href="/pages/gdpr/">Data Protection</a></span>
+        </div>
+    </div>
+</footer>
+
+
+      <script src="/assets/scripts/bootstrap.bundle.min.js"></script>
+      <script src="/assets/scripts/common.js"></script>
+      
+      <!-- Matomo -->
+      <script>
+        var _paq = window._paq = window._paq || [];
+        /* tracker methods like "setCustomDimension" should be called before "trackPageView" */
+        _paq.push(["setDoNotTrack", true]);
+        _paq.push(['trackPageView']);
+        _paq.push(['enableLinkTracking']);
+        (function() {
+          var u="https://stats.existsolutions.com/";
+          _paq.push(['setTrackerUrl', u+'matomo.php']);
+          _paq.push(['setSiteId', '2']);
+          var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+          g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);
+        })();
+      </script>
+      <!-- End Matomo Code -->
+  </body>
+</html>
