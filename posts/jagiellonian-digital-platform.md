@@ -29,4 +29,4 @@ Congratulations to the whole team at the Digital Humanities Lab, directed by
 the memorable TEI conference in Cracow last year), and in particular to the [Labedyt team](https://labedyt.dhlab.uj.edu.pl/),
 led by Magdalena Komorowska. Thank you for a partnership that moves open infrastructure for digital editions forward.
 
-[Presentation slides](https://drive.google.com/file/d/1AzWK5uxri_3B3fpNZ4Z5kZCi9YkIXsNZ/view?usp=sharing) from the event discussing the design principles for the Jagiellonian Digital Platform (in Polish).
+[Original Polish presentation slides](/img/Turska.dziel-i-rzadz-JPC.pdf) from the event discussing the design principles for the Jagiellonian Digital Platform and the [English translation](/img/JPC-design-principles.pdf).
