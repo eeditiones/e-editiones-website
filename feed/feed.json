@@ -10,6 +10,12 @@
     "url": "https://www.e-editiones.org/"
   },
   "items": [{
+      "id": "https://www.e-editiones.org/posts/jagiellonian-digital-platform/",
+      "url": "https://www.e-editiones.org/posts/jagiellonian-digital-platform/",
+      "title": "Jagiellonian Digital Platform",
+      "content_html": "<p>December 11th in Cracow was a real winter day, with snow ❄️ powdering the parks around the Old Town\nwhere a gathering of the Digital Humanities Lab was taking place. The <em>Humanistyka cyfrowa – zbliżenie na tekst</em>\n(Digital Humanities – a close-up on the text) seminar marked the end of the initial funding for the\nDigital Humanities Lab's flagship project, whose aim was to create Jagiellonian University's\ninfrastructure for sustainable digital scholarly editions.</p>\n<figure><img src=\"https://www.e-editiones.org/img/jdp-poster.png\" alt=\"\" /><figcaption>Seminar poster: Digital Humanities – A Close-up on the Text</figcaption></figure>\n<p>The Platform is built on TEI Publisher and Jinks, thus benefitting from a decade of development\nand critical feedback that went into the TEI Publisher ecosystem. But it is important to stress that\nour collaboration also went the other way: the Labedyt research team, the Platform's hosts, were instrumental\nin scoping and funding the work on the Jinks application manager and many of its standard profiles.\nEvery project that builds on Jinks today benefits from that work.</p>\n<p>Congratulations to the whole team at the Digital Humanities Lab, directed by\n<a href=\"https://dhlab.id.uj.edu.pl/kierownictwo\">Jan Rybicki and Agata Kwaśnicka-Janowicz</a> (also organizers of\nthe memorable TEI conference in Cracow last year), and in particular to the <a href=\"https://labedyt.dhlab.uj.edu.pl/\">Labedyt team</a>,\nled by Magdalena Komorowska. Thank you for a partnership that moves open infrastructure for digital editions forward.</p>\n<p><a href=\"https://www.e-editiones.org/img/Turska.dziel-i-rzadz-JPC.pdf\">Original Polish presentation slides</a> from the event discussing the design principles for the Jagiellonian Digital Platform and the <a href=\"https://www.e-editiones.org/img/JPC-design-principles.pdf\">English translation</a>.</p>\n",
+      "date_published": "2026-12-17T00:00:00Z"
+    },{
       "id": "https://www.e-editiones.org/posts/opm-release-0.11/",
       "url": "https://www.e-editiones.org/posts/opm-release-0.11/",
       "title": "OPM 0.11",

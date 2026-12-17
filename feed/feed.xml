@@ -5,12 +5,36 @@
 	
 	<link href="https://www.e-editiones.org/feed/feed.xml" rel="self"/>
 	<link href="https://www.e-editiones.org/"/>
-	<updated>2026-12-06T00:00:00Z</updated>
+	<updated>2026-12-17T00:00:00Z</updated>
 	<id>https://www.e-editiones.org/</id>
 	<author>
 		<name>e-editiones</name>
 		<email>info@e-editiones.org</email>
 	</author>
+	
+	<entry>
+		<title>Jagiellonian Digital Platform</title>
+		<link href="https://www.e-editiones.org/posts/jagiellonian-digital-platform/"/>
+		<updated>2026-12-17T00:00:00Z</updated>
+		<id>https://www.e-editiones.org/posts/jagiellonian-digital-platform/</id>
+		<content type="html">&lt;p&gt;December 11th in Cracow was a real winter day, with snow ❄️ powdering the parks around the Old Town
+where a gathering of the Digital Humanities Lab was taking place. The &lt;em&gt;Humanistyka cyfrowa – zbliżenie na tekst&lt;/em&gt;
+(Digital Humanities – a close-up on the text) seminar marked the end of the initial funding for the
+Digital Humanities Lab&#39;s flagship project, whose aim was to create Jagiellonian University&#39;s
+infrastructure for sustainable digital scholarly editions.&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://www.e-editiones.org/img/jdp-poster.png&quot; alt=&quot;&quot; /&gt;&lt;figcaption&gt;Seminar poster: Digital Humanities – A Close-up on the Text&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;The Platform is built on TEI Publisher and Jinks, thus benefitting from a decade of development
+and critical feedback that went into the TEI Publisher ecosystem. But it is important to stress that
+our collaboration also went the other way: the Labedyt research team, the Platform&#39;s hosts, were instrumental
+in scoping and funding the work on the Jinks application manager and many of its standard profiles.
+Every project that builds on Jinks today benefits from that work.&lt;/p&gt;
+&lt;p&gt;Congratulations to the whole team at the Digital Humanities Lab, directed by
+&lt;a href=&quot;https://dhlab.id.uj.edu.pl/kierownictwo&quot;&gt;Jan Rybicki and Agata Kwaśnicka-Janowicz&lt;/a&gt; (also organizers of
+the memorable TEI conference in Cracow last year), and in particular to the &lt;a href=&quot;https://labedyt.dhlab.uj.edu.pl/&quot;&gt;Labedyt team&lt;/a&gt;,
+led by Magdalena Komorowska. Thank you for a partnership that moves open infrastructure for digital editions forward.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://www.e-editiones.org/img/Turska.dziel-i-rzadz-JPC.pdf&quot;&gt;Original Polish presentation slides&lt;/a&gt; from the event discussing the design principles for the Jagiellonian Digital Platform and the &lt;a href=&quot;https://www.e-editiones.org/img/JPC-design-principles.pdf&quot;&gt;English translation&lt;/a&gt;.&lt;/p&gt;
+</content>
+	</entry>
 	
 	<entry>
 		<title>OPM 0.11</title>
