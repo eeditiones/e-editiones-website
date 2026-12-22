@@ -1,6 +1,6 @@
 ---
-title: "Security advice on eXist-db and eXist applications"
-short: "Security advice for eXist-db"
+title: "Security advice on TEI Publisher-based applications"
+short: "Security advice for TEI Publisher"
 lead: "Risk mitigation for applications running on eXist-db"
 author: Wolfgang Meier, Magdalena Turska
 date: 2026-12-22
