@@ -1,14 +1,14 @@
 ---
 title: "Security advice on eXist-db and eXist application"
 short: "Security advice for eXist-db"
-lead: "Security advice for risk mitigation for applications running on eXist-db"
+lead: "Risk mitigation for applications running on eXist-db"
 author: Wolfgang Meier, Magdalena Turska
 date: 2026-12-22
 tags:
   - announcements
   - e-editiones
-coverImage: 
-coverImageCredits: 
+coverImage: luis-villasmil-security.jpg
+coverImageCredits: 'Photo by <a href="https://unsplash.com/@villxsmil?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Luis Villasmil</a> on <a href="https://unsplash.com/photos/person-in-hoodie-against-brick-wall-S2qA7JhjI6Y?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Unsplash</a>'
 ---
 
 # Increase protection of existing installations
