@@ -11,7 +11,7 @@ coverImage: security-guide.png
 coverImageCredits: 'Magdalena Turska; image background <a href="https://pixabay.com/photos/signpost-direction-blank-6609445/">Geralt on Pixabay</a>'
 ---
 
-**eXist-db 6.4.2** is out. It contains important fixes and safer default settings. At this point, we do __not recommend__ to update your existing installations to eXist-db 6.4.2 **yet**. The full release notes are [here](https://exist-db.org/exist/apps/wiki/blogs/eXist/eXistdb642).
+**eXist-db 6.4.2** is out. It contains important fixes and safer default settings. At this point, we do __not recommend__ to update your existing installations to eXist-db 6.4.2 **yet**.
 The tighter defaults **may disable features** that some applications rely on. An accompanying release of Jinks/TEI Publisher will follow in the next few days, so if you run Jinks-based applications, you should be able to update smoothly. 
 
 Before the new Jinks/TEI Publisher is available we have prepared this **advisory guide**. It will also be useful for maintainers of **all other eXist-db applications**.
@@ -24,17 +24,17 @@ You can protect your existing installation by following these steps, which apply
 
 For non-TEI Publisher applications, you'd need to adapt the script or go through the issues manually.
 
-## 1. Log in
+### 1. Log in
 
 Open `eXide`, click **Login** at the top right and log in as `admin`. If you never set a password, see the [eXist documentation](https://exist-db.org/exist/apps/doc/security).
 
 For each step below, choose **File > New XQuery**, paste the text and click **Eval**. You do not need to save anything.
 
-## 2. Protect your applications
+### 2. Protect your applications
 
 This script finds all TEI Publisher applications on your server and updates the configuration of each. It keeps a copy of every file it changes.
 
-### Protection script
+#### Protection script
 
 ```xquery
 xquery version "3.1";
@@ -128,7 +128,7 @@ Every application should be listed as **protected**. If one says **PLEASE ASK FO
 
 Now open your website and click through a few pages. If part of a text stays empty, one of your templates probably uses its own `xpath` expression. Run the `undo script` below, add the expression to the list at the top of the script, and run it again.
 
-### Undo script
+#### Undo script
 
 ```xquery
 xquery version "3.1";
@@ -144,7 +144,7 @@ let $restored := (
 return $app || ": restored"
 ```
 
-## 3. Change the default passwords
+### 3. Change the default passwords
 
 This script lists all accounts and shows which ones still have a default password.
 
@@ -173,16 +173,16 @@ After updating passwords for all affected accounts, run the list again to check.
 
 **If you see an account you do not recognise** in the list, especially with administrator (dba) privileges, contact support before you delete anything.
 
-## 4. Additional things to check
+### 4. Additional things to check
 
 Please make sure that the server only exposes applications you intend to be public. The `/exist/rest`, `/exist/xmlrpc` and `/exist/webdav` addresses should be blocked from outside. _eXide_ and the _dashboard_ should only be reachable from your internal network. This requires a proxy to run in front of eXist-db, which is recommended in all cases.
 
-## 5. Support
+### 5. Support
 
 You may have IT Support available in your institution if you need assistance securing your applications and hardening the server environment. If not, you may ask for community (volunteer) support in [e-editiones Slack channel or mailing list](https://www.e-editiones.org/pages/get-in-touch/), as well as other community spaces.
 
 A number of companies and individuals offer professional (paid) support. [eXist Solutions](https://existsolutions.com/) is the one recommended on [eXist-db project website](https://exist-db.org/exist/apps/homepage/index.html) for general eXist-db and eXist-based applications. For TEI Publisher queries you may prefer [Jinntec](https://jinntec.de/).
 
-## 6. Credits
+### 6. Credits
 
 Many thanks are due to the **eXist core team**, above all Juri Leino, Duncan Paterson, Olaf Schreck, Dannes Wessels, Patrick Reinhart and Wolfgang Meier, who have generously supported the community with this major effort.
