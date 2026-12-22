@@ -65,9 +65,9 @@ With a packed programme of community meetings, workshops and project talks, not 
 
 ## New in the family
 
-A powerful command line: the `jinks-cli` command-line tool has been extended and now provides all commands and switches to keep the file-system copy of your application in sync with the database. Devs (and coding agents) love it (read more).
+A powerful command line: the [`jinks-cli`](https://eeditiones.github.io/jinks-cli/) command-line tool has been extended and now provides all commands and switches to keep the file-system copy of your application in sync with the database. Devs (and coding agents) love it ([read more](https://teipublisher.org/doc/documentation.xml?id=development-workflow-local#development-workflow-local)).
 
-ODDity is a new extension for Visual Studio Code-based IDEs (Cursor, Antigravity, Windsurf, Kiro …), providing a graphical editor for ODDs — similar to the web-based editor in TEI Publisher.
+[ODDity](https://open-vsx.org/extension/e-editiones/oddity) is a new extension for Visual Studio Code-based IDEs (Cursor, Antigravity, Windsurf, Kiro …), providing a graphical editor for ODDs — similar to the web-based editor in TEI Publisher.
 
 
 ## Project presentations
