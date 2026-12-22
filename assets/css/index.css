@@ -3,7 +3,7 @@
 /* Defaults */
 :root {
   --font-family-headings: "Zilla Slab", serif;
-  --font-family-body: "Lato Light", sans-serif;
+  --font-family-body: "Lato", sans-serif;
   /*--font-size-h1: 2.488rem;*/
   --font-size-h1: clamp(1.5rem, 8vw, 2.488rem);
   --font-size-h2: 2.074rem;
@@ -859,6 +859,16 @@ ul.cloud li:nth-child(5n+1) a { --color: var(--color-4); }
   color: #212529;
 }
 
+/* Copy button on code blocks, added by common.js */
+.code-block {
+  margin: .5em 0;
+}
+
+.code-block .code-copy {
+  display: block;
+  margin: 0 0 .25rem auto;
+}
+
 @media print {
   html {
     font-size: 100%;
@@ -868,7 +878,7 @@ ul.cloud li:nth-child(5n+1) a { --color: var(--color-4); }
     margin: 2cm;
   }
 
-  header, footer, .banner, .tagline {
+  header, footer, .banner, .tagline, .code-block .code-copy {
     display: none;
   }
 
