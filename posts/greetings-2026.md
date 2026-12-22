@@ -17,7 +17,7 @@ We started with a bang in February, launching **Jinks** (TEI Publisher 10), thus
 
 <a href="/posts/tei-publisher-10-0-0/">
     <figure class="right-margin">
-        <img src="/img/tei-publisher-jinks-no-text.jpg" alt="Vintage Rheinmetall typewriter">
+        <img src="/img/tei-publisher-jinks-no-text.jpg" alt="Graffiti mural reading TEI Publisher introducing Jinks">
         <figcaption>TEI Publisher 10</figcaption>
     </figure>
 </a>
@@ -40,7 +40,7 @@ With a packed programme of community meetings, workshops and project talks, not 
 
 <a href="/posts/when-the-wall-came-down/">
     <figure class="right-margin" style="clear: both;">
-        <img src="/img/when-the-wall-came-down-1.png" alt="When the Wall Came Down">
+        <img src="/img/when-the-wall-came-down-1.png" alt="Homepage of the When the Wall Came Down edition, with the title over a Berlin Wall photograph and a timeline of diplomatic documents from 1989 to 1990">
         <figcaption>When the Wall Came Down</figcaption>
     </figure>
 </a>
@@ -53,7 +53,7 @@ With a packed programme of community meetings, workshops and project talks, not 
 
 <a href="/posts/opm-release-0.10/">
     <figure class="right-margin" style="clear: both;">
-        <img src="/img/opm-thumbnail.png" alt="OPM 0.10.0 with monograph, correspondence and TEI Guidelines examples">
+        <img src="/img/opm-thumbnail.png" alt="Stacked screens from the Briefedition Alfred Escher, showing the homepage, a search result, a letter, and a chronology">
         <figcaption>OPM 0.10</figcaption>
     </figure>
 </a>
@@ -73,7 +73,7 @@ ODDity is a new extension for Visual Studio Code-based IDEs (Cursor, Antigravity
 ## Project presentations
 
 
-<a href="/posts/opm-release-0.10/">
+<a href="/posts/community-meeting-corel2026/">
     <figure class="right-margin" style="clear: both;">
         <img src="/img/corel-portrait.png" alt="A blue-tinted historical photograph of an elderly man with a white beard and dark robe, with the text of Chinese legal codes overlaid in red behind him.">
         <figcaption>COREL: Chinese Law Sources</figcaption>
