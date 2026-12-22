@@ -102,12 +102,13 @@ A powerful command line: the [`jinks-cli`](https://eeditiones.github.io/jinks-cl
 
 * **24 February, Vienna — [DHd 2026 workshop](/posts/conference-dhd2026/)** with Universitätsbibliothek Kiel: *TEI Publisher reloaded: Digitale Editionen mit System – modular, nachhaltig, community-orientiert*. A full-day, German-language, hands-on session on TEI Publisher 10 and Jinks. [Workshop page](/dhd2026)
 * **May, Lublin — [Jinks workshop at ESTS 2026](/posts/ests-2026-workshop/).** A pre-conference session dedicated to the Polish-speaking community of digital textual editors. The outline is available at the [TEI Publisher learning hub](https://github.com/eeditiones/workshop#tei-publisher-learning-hub).
-* **11 December, Kraków — [Jagiellonian Digital Platform](/posts/jagiellonian-digital-platform/).** Seminar talk presenting Jagiellonian University’s infrastructure for sustainable digital scholarly editions, built on TEI Publisher and Jinks. [Polish slides](/img/Turska.dziel-i-rzadz-JPC.pdf) · [English slides](/img/JPC-design-principles.pdf)
+* **11 December, Kraków — [Jagiellonian Digital Platform](/posts/jagiellonian-digital-platform/).** Seminar talk presenting design principles behind Jagiellonian University’s infrastructure for sustainable digital scholarly editions, built on TEI Publisher and Jinks. [Polish slides](/img/Turska.dziel-i-rzadz-JPC.pdf) · [English slides](/img/JPC-design-principles.pdf)
 
 
-## TODO
-* **3 March — association assembly.** Invitation, minutes and accounts are listed on the [meeting minutes](/pages/meeting-minutes/) page.
+## Thanks
 
-Thank you to everyone who released software, taught a workshop, presented a project, or joined a meeting this year. We look forward to continuing the work together in 2027.
+Thank you to everyone who helped to build, test and maintain our projects, taught a workshop, presented at, or joined one of the community meetings this year. We look forward to continuing the work together in 2027.
 
-Substantial financial support came from the [Digital Humanities Lab at Jagiellonian University](https://dhlab.id.uj.edu.pl), the [Office of the Historian at the US Department of State](https://history.state.gov/about), and the [Polish Academy of Sciences](https://pan.pl/).
+Development of [Jinks](/posts/tei-publisher-10-0-0/) was supported by the [Digital Humanities Lab at Jagiellonian University](https://dhlab.id.uj.edu.pl), the [Office of the Historian at the US Department of State](https://history.state.gov/about), the [Polish Academy of Sciences](https://pan.pl/), and [Jinntec](https://jinntec.de). None of this would have been possible without [eXist-db](https://exist-db.org). Our heartfelt thanks go to its core development team.
+
+Development of the [Open Processing Model](https://opm.e-editiones.org/) was supported by the [Ernst Göhner Stiftung](https://www.ernst-goehner-stiftung.ch/), the [Swiss Academy of Humanities and Social Sciences](https://www.sagw.ch/), the [Zentralbibliothek Zürich](https://www.zb.uzh.ch/), the [Zentrum Digitale Editionen & Editionsanalytik](https://www.zde.uzh.ch/) at Universität Zürich, and the [Karl Barth-Stiftung](https://theologie.unibas.ch/de/karl-barth-zentrum/).
