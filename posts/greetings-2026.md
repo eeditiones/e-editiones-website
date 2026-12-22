@@ -104,11 +104,20 @@ A powerful command line: the [`jinks-cli`](https://eeditiones.github.io/jinks-cl
 * **May, Lublin — [Jinks workshop at ESTS 2026](/posts/ests-2026-workshop/).** A pre-conference session dedicated to the Polish-speaking community of digital textual editors. The outline is available at the [TEI Publisher learning hub](https://github.com/eeditiones/workshop#tei-publisher-learning-hub).
 * **11 December, Kraków — [Jagiellonian Digital Platform](/posts/jagiellonian-digital-platform/).** Seminar talk presenting design principles behind Jagiellonian University’s infrastructure for sustainable digital scholarly editions, built on TEI Publisher and Jinks. [Polish slides](/img/Turska.dziel-i-rzadz-JPC.pdf) · [English slides](/img/JPC-design-principles.pdf)
 
-
 ## Thanks
 
-Thank you to everyone who helped to build, test and maintain our projects, taught a workshop, presented at, or joined one of the community meetings this year. We look forward to continuing the work together in 2027.
+What we can look back on this year is the work of many people. Thank you to everyone who wrote code, tested releases, reported bugs, improved the documentation, taught a workshop, or presented at or joined one of our community meetings.
 
-Development of [Jinks](/posts/tei-publisher-10-0-0/) was supported by the [Digital Humanities Lab at Jagiellonian University](https://dhlab.id.uj.edu.pl), the [Office of the Historian at the US Department of State](https://history.state.gov/about), the [Polish Academy of Sciences](https://pan.pl/), and [Jinntec](https://jinntec.de). None of this would have been possible without [eXist-db](https://exist-db.org). Our heartfelt thanks go to its core development team.
+Development of [Jinks](/posts/tei-publisher-10-0-0/) was supported by the [Digital Humanities Lab at Jagiellonian University](https://dhlab.id.uj.edu.pl), the [Office of the Historian at the US Department of State](https://history.state.gov/about), the [Polish Academy of Sciences](https://pan.pl/), and [Jinntec](https://jinntec.de).
 
-Development of the [Open Processing Model](https://opm.e-editiones.org/) was supported by the [Ernst Göhner Stiftung](https://www.ernst-goehner-stiftung.ch/), the [Swiss Academy of Humanities and Social Sciences](https://www.sagw.ch/), the [Zentralbibliothek Zürich](https://www.zb.uzh.ch/), the [Zentrum Digitale Editionen & Editionsanalytik](https://www.zde.uzh.ch/) at Universität Zürich, and the [Karl Barth-Stiftung](https://theologie.unibas.ch/de/karl-barth-zentrum/).
+The [Open Processing Model](https://opm.e-editiones.org/) was made possible by the [Ernst Göhner Stiftung](https://www.ernst-goehner-stiftung.ch/), the [Swiss Academy of Humanities and Social Sciences](https://www.sagw.ch/), the [Zentralbibliothek Zürich](https://www.zb.uzh.ch/), the [Zentrum Digitale Editionen & Editionsanalytik](https://www.zde.uzh.ch/) at Universität Zürich, and the [Karl Barth-Stiftung](https://theologie.unibas.ch/de/karl-barth-zentrum/).
+
+TEI Publisher and Jinks (among many others) stand on the shoulders of [eXist-db](https://exist-db.org), and our heartfelt thanks go to its core development team.
+
+## Looking ahead, together
+
+It has been a remarkably productive year for a non-profit association without a budget of its own. e-editiones can only achieve this much because people volunteer their time and expertise so generously, and because institutions and projects choose to pool resources and fund work that everybody can then use.
+
+It also means that none of it can be taken for granted. If your edition relies on TEI Publisher, Jinks or OPM, please keep the society in mind when you plan your next project or write a grant application. A feature commissioned by a project, a few days of developer time, a bug fix or a [membership](/pages/how-to-become-a-member/) all contribute towards a common goal, and the whole community benefits.
+
+Together, we can build and sustain what none of us, not even a large institution, could do alone, and that is precisely the point. Thank you for being part of this epic quest for open and sustainable editions. We are counting on your support in 2027!
