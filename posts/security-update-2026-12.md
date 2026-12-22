@@ -22,7 +22,7 @@ Before the new Jinks/TEI Publisher is available we have prepared this **advisory
 
 You can protect your existing installation by following these steps, which apply to TEI Publisher 8 or later, including Jinks. All you need is eXide and the password of the `admin` user. It takes about 15 minutes.
 
-For non-TEI Publisher applications, you'd need to adapt the script or go through the issues manually.
+If you prefer to patch manually, you can also find the necessary changes by checking the x.x.x-patch branches in either the [Jinks](https://github.com/eeditiones/jinks) repository (for version 10 and newer) or the [tei-publisher-app](https://github.com/eeditiones/tei-publisher-app) repository (versions 8 to 9).
 
 ### 1. Log in
 
