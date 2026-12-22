@@ -72,6 +72,14 @@ ODDity: a new extension for Visual Studio Code-based IDEs (Cursor, Antigravity, 
 
 ## Project presentations
 
+
+<a href="/posts/opm-release-0.10/">
+    <figure class="right-margin" style="clear: both;">
+        <img src="/img/corel-portrait.png" alt="A blue-tinted historical photograph of an elderly man with a white beard and dark robe, with the text of Chinese legal codes overlaid in red behind him.">
+        <figcaption>Co</figcaption>
+    </figure>
+</a>
+
 * **11 March — [Nägeli correspondence online](/posts/naegeli-edition-online/).** The Zentralbibliothek Zürich published its first digital edition, one of the first editions built with TEI Publisher 10.
 * **16 June — [COREL: evolution of Chinese Law Sources (1646–1906)](/posts/community-meeting-corel2026/).** Presentation of an online edition carried at Université Côte d’Azur with partner institutions. Users can reconstruct a virtual code of Qing law for a given year, or follow how individual statutes change, split and merge over time. The publication platform is TEI Publisher with a custom visualisation.
 * **1 December — [Grimm Tradalign](/posts/community-event-grimm/).** Presentation of an alignment tool for a multilingual Grimm corpus, covering the conversion of verified transcriptions to TEI, pairwise alignment with a pivot version, and a multi-parallel query interface implemented with TEI Publisher, together with the Parataxe management interface. [Recording](https://friprogramvarusyndikatet.tv/w/bKUJ1bZYr8x3UL784VEGAF)
