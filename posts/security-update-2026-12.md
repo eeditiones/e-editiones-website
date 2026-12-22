@@ -11,12 +11,12 @@ coverImage: security-guide.png
 coverImageCredits: 'Magdalena Turska; image background <a href="https://pixabay.com/photos/signpost-direction-blank-6609445/">Geralt on Pixabay</a>'
 ---
 
-**eXist-db 6.4.2** is out. It contains important fixes and safer default settings. At this point, we do __not recommend__ to update your existing installations to eXist-db 6.4.2 **yet**.
-The tighter defaults **may disable features** that some applications rely on. An accompanying release of Jinks/TEI Publisher will follow in the next few days, so if you run Jinks-based applications, you should be able to update smoothly. 
+**eXist-db 6.4.2** is out. It contains important fixes and safer default settings. At this point, we do __not recommend__ updating your existing installations to eXist-db 6.4.2 **yet**.
+The tighter defaults **may disable features** that some applications rely on. An accompanying release of Jinks/TEI Publisher will follow in the next few days, so if you run Jinks-based applications, you should be able to update smoothly.
 
-Before the new Jinks/TEI Publisher is available we have prepared this **advisory guide**. It will also be useful for maintainers of **all other eXist-db applications**.
+Before the new Jinks/TEI Publisher is available, we have prepared this **advisory guide**. It will also be useful for maintainers of **all other eXist-db applications**.
 
-**Note**: the adivsory addresses the issue on the application level. The better approach obviously is to also handle it on the database level. However, this requires configuration changes and a restart. Please check the _If you Cannot Upgrade_ section in the [security defaults](https://exist-db.org/exist/apps/doc/security-defaults#cannot-upgrade).
+**Note**: The advisory addresses the issues on the application level. Obviously, the better approach is to also handle them on the database level. However, this requires configuration changes and a restart. Please check the _If You Cannot Upgrade_ section in the [security defaults](https://exist-db.org/exist/apps/doc/security-defaults#cannot-upgrade).
 
 ## Advisory
 
@@ -161,15 +161,15 @@ return
     || (if (sm:get-user-groups($user) = "dba") then " (administrator)" else "")
 ```
 
-Change password for each account that was flagged, using a different strong password for each:
+Change the password for each account that was flagged, using a different strong password for each:
 
 ```xquery
 sm:passwd("admin", "your new password")
 ```
 
-Replace the `admin` from the example above with the account name and run the code snippet in eXide. 
+Replace `admin` in the example above with the account name and run the code snippet in eXide.
 
-After updating passwords for all affected accounts, run the list again to check. 
+After updating passwords for all affected accounts, run the listing script again to check.
 
 **If you see an account you do not recognise** in the list, especially with administrator (dba) privileges, contact support before you delete anything.
 
@@ -179,9 +179,9 @@ Please make sure that the server only exposes applications you intend to be publ
 
 ### 5. Support
 
-You may have IT Support available in your institution if you need assistance securing your applications and hardening the server environment. If not, you may ask for community (volunteer) support in [e-editiones Slack channel or mailing list](https://www.e-editiones.org/pages/get-in-touch/), as well as other community spaces.
+You may have IT support available in your institution if you need assistance securing your applications and hardening the server environment. If not, you may ask for community (volunteer) support in the [e-editiones Slack channel or mailing list](https://www.e-editiones.org/pages/get-in-touch/), as well as other community spaces.
 
-A number of companies and individuals offer professional (paid) support. [eXist Solutions](https://existsolutions.com/) is the one recommended on [eXist-db project website](https://exist-db.org/exist/apps/homepage/index.html) for general eXist-db and eXist-based applications. For TEI Publisher queries you may prefer [Jinntec](https://jinntec.de/).
+A number of companies and individuals offer professional (paid) support. [eXist Solutions](https://existsolutions.com/) is the one recommended on the [eXist-db project website](https://exist-db.org/exist/apps/homepage/index.html) for general eXist-db and eXist-based applications. For TEI Publisher queries, you may prefer [Jinntec](https://jinntec.de/).
 
 ### 6. Credits
 
