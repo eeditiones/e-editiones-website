@@ -7,8 +7,8 @@ date: 2026-12-22
 tags:
   - announcements
   - e-editiones
-coverImage: luis-villasmil-security.jpg
-coverImageCredits: 'Photo by <a href="https://unsplash.com/@villxsmil?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Luis Villasmil</a> on <a href="https://unsplash.com/photos/person-in-hoodie-against-brick-wall-S2qA7JhjI6Y?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Unsplash</a>'
+coverImage: security-guide.png
+coverImageCredits: 'Magdalena Turska; image background <a href="https://pixabay.com/photos/signpost-direction-blank-6609445/">Geralt on Pixabay</a>'
 ---
 
 # Increase protection of existing installations
