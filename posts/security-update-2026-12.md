@@ -144,9 +144,24 @@ let $restored := (
 return $app || ": restored"
 ```
 
-### 3. Change the default passwords
+### 3. Secure the default accounts
 
-This script lists all accounts and shows which ones still have a default password.
+eXist-db comes with a few accounts which nobody needs to log in with. This script disables them. Your applications keep working, and visitors can still use your website without logging in.
+
+```xquery
+xquery version "3.1";
+
+for $user in ("eXide", "monex", "packageservice", "guest")
+where sm:user-exists($user)
+return (
+    sm:set-account-enabled($user, false()),
+    $user || ": disabled"
+)
+```
+
+**If your server runs in Docker**, it may be reported as "unhealthy" afterwards, although it works normally: the built-in health check logs in as `guest`. If your setup depends on this check, remove `"guest"` from the list in the script. To enable the account again, run `sm:set-account-enabled("guest", true())`.
+
+The next script lists all accounts and shows which ones still have a default password.
 
 ```xquery
 xquery version "3.1";
@@ -157,7 +172,11 @@ let $default := some $password in ("", "simple", "demo", "admin", $user)
 order by $user
 return
     $user
-    || (if ($default) then " - CHANGE THE PASSWORD" else " - ok")
+    || (
+        if (not(sm:is-account-enabled($user))) then " - disabled"
+        else if ($default) then " - CHANGE THE PASSWORD"
+        else " - ok"
+    )
     || (if (sm:get-user-groups($user) = "dba") then " (administrator)" else "")
 ```
 
