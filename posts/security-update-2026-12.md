@@ -1,5 +1,5 @@
 ---
-title: "Security advice on eXist-db and eXist application"
+title: "Security advice on eXist-db and eXist applications"
 short: "Security advice for eXist-db"
 lead: "Risk mitigation for applications running on eXist-db"
 author: Wolfgang Meier, Magdalena Turska
@@ -13,10 +13,7 @@ coverImageCredits: 'Photo by <a href="https://unsplash.com/@villxsmil?utm_source
 
 # Increase protection of existing installations
 
-**eXist-db 6.4.2** is out. It addresses a number of vulnerabilities and provides safer default settings. The full release notes are [here](https://exist-db.org/exist/apps/wiki/blogs/eXist/eXistdb642). 
-
-Many thanks are due to the **eXist core team**, above all Juri Leino, Duncan Paterson, Olaf Schreck, Dannes Wessels, Patrick Reinhart and Wolfgang Meier, who have generously supported the community with this major effort.
-
+**eXist-db 6.4.2** is out. It contains important fixes and safer default settings. At this point, we do __not recommend__ to update your existing installations to eXist-db 6.4.2 **yet**. The full release notes are [here](https://exist-db.org/exist/apps/wiki/blogs/eXist/eXistdb642).
 The tighter defaults **may disable features** that some applications rely on. An accompanying release of Jinks/TEI Publisher will follow in the next few days, so if you run Jinks-based applications, you should be able to update smoothly. 
 
 Before the new Jinks/TEI Publisher is available we have prepared this **advisory guide**. It will also be useful for maintainers of **all other eXist-db applications**.
@@ -25,28 +22,28 @@ Apart from the list below, make sure to follow the [security defaults](https://e
 
 ## TEI Publisher applications
 
-At this point, we do __not recommend__ to update your existing installations to eXist-db 6.4.2 **yet**. A new release of TEI Publisher 11, which will work on eXist 6.4.2 and 7 is to be expected in the next days.
+ A new release of TEI Publisher 11, which will work on eXist 6.4.2 and 7 is to be expected in the next days.
 
-However, you can protect your existing installation by following these steps, which apply for all TEI Publisher and Jinks versions from 7 to 11.0.2. All you need is eXide and the password of the `admin` user. It takes about 15 minutes.
+However, you can protect your existing installation by following these steps, which apply to TEI Publisher 7 or later, including Jinks. All you need is eXide and the password of the `admin` user. It takes about 15 minutes.
 
 For non-TEI Publisher applications, you'd need to adapt the script or go through the issues manually.
 
 ## 1. Log in
 
-Open `eXide`, click **Login** at the top right and log in as `admin`. If the password is empty, just leave the field blank.
+Open `eXide`, click **Login** at the top right and log in as `admin`. If you never set a password, see the [eXist documentation](https://exist-db.org/exist/apps/doc/security).
 
 For each step below, choose **File > New XQuery**, paste the text and click **Eval**. You do not need to save anything.
 
 ## 2. Protect your applications
 
-This script finds all TEI Publisher applications on your server and adds a security check to each. It keeps a copy of every file it changes.
+This script finds all TEI Publisher applications on your server and updates the configuration of each. It keeps a copy of every file it changes.
 
-### Diagnostic script
+### Protection script
 
 ```xquery
 xquery version "3.1";
 
-(: Expressions your own templates use in the "xpath" attribute of pb-view :)
+(: Expressions used in your templates :)
 declare variable $my-xpaths := (
     "//text",
     "//text[@type='source']",
@@ -67,36 +64,36 @@ declare function local:check($source as xs:string) as xs:string {
         else if (contains($source, "not(matches($exist:path, ""^/+api/+""))")) then "^$"
         else "\.(png|jpg|jpeg|gif|tif|tiff|txt|mei)$"
     let $xpaths := string-join($my-xpaths ! ('"' || replace(replace(., "&amp;", "&amp;amp;"), '"', '""') || '"'), ", ")
-    return ``[(: security check: start :)
-declare function local:security-decode($s as xs:string) as xs:string {
+    return ``[(: request check: start :)
+declare function local:request-decode($s as xs:string) as xs:string {
     try { xmldb:decode($s) } catch * { $s }
 };
-declare function local:security-plain($s as xs:string) as xs:string {
+declare function local:request-plain($s as xs:string) as xs:string {
     translate(replace($s, "\s", ""), '"', "'")
 };
-declare function local:security-ok() as xs:boolean {
-    let $path := local:security-decode($exist:path)
+declare function local:request-ok() as xs:boolean {
+    let $path := local:request-decode($exist:path)
     let $read := request:get-method() = ("GET", "HEAD", "OPTIONS")
     return
         not(matches($path, "(^|/)\.\.(/|$)"))
         and not(matches($path, "/tex$") and not(matches($path, "^/+api/+document/")))
         and ($read or (matches($path, "^/+api/") and not(matches($path, "`{$static}`")) and not(matches($path, "`{$files}`", "s"))))
         and (every $param in tokenize(request:get-query-string(), "&amp;") satisfies
-            let $name := local:security-decode(substring-before($param || "=", "="))
-            let $value := local:security-decode(substring-after($param, "="))
+            let $name := local:request-decode(substring-before($param || "=", "="))
+            let $value := local:request-decode(substring-after($param, "="))
             return
-                not($name = ("_query", "_xpath", "_xsl", "_source"))
+                (not(matches($name, "^_[a-zA-Z]")) or $name = ("_target", "_api"))
                 and not(matches($value, "(^|/)\.\.(/|$)"))
                 and ($name != "xpath" or normalize-space($value) = ""
                     or matches($value, "^/id\('[\w.\-]+'\)$")
-                    or local:security-plain($value) = (`{$xpaths}`) ! local:security-plain(.)))
+                    or local:request-plain($value) = (`{$xpaths}`) ! local:request-plain(.)))
 };
 
-if (not(local:security-ok())) then (
+if (not(local:request-ok())) then (
     response:set-status-code(400),
     <error>Request not allowed</error>
 )
-(: security check: end :)
+(: request check: end :)
 
 else if (]``
 };
@@ -108,7 +105,7 @@ where util:binary-doc-available($file)
 let $source := util:binary-to-string(util:binary-doc($file))
 where matches($source, "modules/(lib/)?(api\.xql|\{\$(main|file)\})")
 return
-    if (contains($source, "security check: start")) then
+    if (contains($source, "check: start :)")) then
         $app || ": already protected"
     else if (not(matches($source, "^if \(", "m"))) then
         $app || ": PLEASE ASK FOR HELP, this application could not be protected"
@@ -141,8 +138,6 @@ let $restored := (
 )
 return $app || ": restored"
 ```
-
-</details>
 
 ## 3. Change the default passwords
 
@@ -182,3 +177,7 @@ Please make sure that the server only exposes applications you intend to be publ
 You may have IT Support available in your institution if you need assistance securing your applications and hardening the server environment. If not, you may ask for community (volunteer) support in [e-editiones Slack channel or mailing list](https://www.e-editiones.org/pages/get-in-touch/), as well as other community spaces.
 
 A number of companies and individuals offer professional (paid) support. [eXist Solutions](https://existsolutions.com/) is the one recommended on [eXist-db project website](https://exist-db.org/exist/apps/homepage/index.html) for general eXist-db and eXist-based applications. For TEI Publisher queries you may prefer [Jinntec](https://jinntec.de/).
+
+## 6. Credits
+
+Many thanks are due to the **eXist core team**, above all Juri Leino, Duncan Paterson, Olaf Schreck, Dannes Wessels, Patrick Reinhart and Wolfgang Meier, who have generously supported the community with this major effort.
