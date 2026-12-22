@@ -11,20 +11,16 @@ coverImage: security-guide.png
 coverImageCredits: 'Magdalena Turska; image background <a href="https://pixabay.com/photos/signpost-direction-blank-6609445/">Geralt on Pixabay</a>'
 ---
 
-# Increase protection of existing installations
-
 **eXist-db 6.4.2** is out. It contains important fixes and safer default settings. At this point, we do __not recommend__ to update your existing installations to eXist-db 6.4.2 **yet**. The full release notes are [here](https://exist-db.org/exist/apps/wiki/blogs/eXist/eXistdb642).
 The tighter defaults **may disable features** that some applications rely on. An accompanying release of Jinks/TEI Publisher will follow in the next few days, so if you run Jinks-based applications, you should be able to update smoothly. 
 
 Before the new Jinks/TEI Publisher is available we have prepared this **advisory guide**. It will also be useful for maintainers of **all other eXist-db applications**.
 
-Apart from the list below, make sure to follow the [security defaults](https://exist-db.org/exist/apps/doc/security-defaults) and [good practice for production use](https://exist-db.org/exist/apps/doc/production_good_practice).
+**Note**: the adivsory addresses the issue on the application level. The better approach obviously is to also handle it on the database level. However, this requires configuration changes and a restart. Please check the _If you Cannot Upgrade_ section in the [security defaults](https://exist-db.org/exist/apps/doc/security-defaults#cannot-upgrade).
 
-## TEI Publisher applications
+## Advisory
 
- A new release of TEI Publisher 11, which will work on eXist 6.4.2 and 7 is to be expected in the next days.
-
-However, you can protect your existing installation by following these steps, which apply to TEI Publisher 7 or later, including Jinks. All you need is eXide and the password of the `admin` user. It takes about 15 minutes.
+You can protect your existing installation by following these steps, which apply to TEI Publisher 8 or later, including Jinks. All you need is eXide and the password of the `admin` user. It takes about 15 minutes.
 
 For non-TEI Publisher applications, you'd need to adapt the script or go through the issues manually.
 
@@ -47,9 +43,16 @@ xquery version "3.1";
 declare variable $my-xpaths := (
     "//text",
     "//text[@type='source']",
+    "//text[@type='source']/body",
     "//text[@type='translation']",
+    "//text[@xml:lang='pl']/body",
+    "! (.//text[@xml:lang = 'la']/body | .//text/body)[1]",
     "//teiHeader",
+    "//teiHeader/fileDesc/titleStmt",
     "//teiHeader/fileDesc/titleStmt/title",
+    "//teiHeader/fileDesc/titleStmt/title[1]",
+    "//teiHeader/fileDesc/titleStmt/title[@type='main']",
+    "//article-meta",
     "//div[@type='original']"
 );
 
@@ -82,7 +85,8 @@ declare function local:request-ok() as xs:boolean {
             let $name := local:request-decode(substring-before($param || "=", "="))
             let $value := local:request-decode(substring-after($param, "="))
             return
-                (not(matches($name, "^_[a-zA-Z]")) or $name = ("_target", "_api"))
+                not(matches($name, "^_[qx]"))
+                and not($name = "_source" and $value = "yes")
                 and not(matches($value, "(^|/)\.\.(/|$)"))
                 and ($name != "xpath" or normalize-space($value) = ""
                     or matches($value, "^/id\('[\w.\-]+'\)$")
@@ -103,11 +107,12 @@ let $folder := repo:get-root() || "/" || $app
 let $file := $folder || "/controller.xql"
 where util:binary-doc-available($file)
 let $source := util:binary-to-string(util:binary-doc($file))
-where matches($source, "modules/(lib/)?(api\.xql|\{\$(main|file)\})")
+let $supported := matches($source, "modules/(lib/)?(api\.xql|\{\$(main|file)\})")
+where $supported or contains($source, "tei-simple")
 return
     if (contains($source, "check: start :)")) then
         $app || ": already protected"
-    else if (not(matches($source, "^if \(", "m"))) then
+    else if (not($supported and matches($source, "^if \(", "m"))) then
         $app || ": PLEASE ASK FOR HELP, this application could not be protected"
     else
         let $first := analyze-string($source, "^if \(", "m")/*:match[1]
