@@ -72,6 +72,15 @@
       "logo": "mpilhlt.svg"
     },
     {
+      "name": "Salem State University",
+      "url": "https://www.salemstate.edu/",
+      "sub": [
+        {
+          "text": "Salem, Massachusetts"
+        }
+      ]
+    },
+    {
       "name": "Schola Cantorum Basiliensis",
       "url": "https://www.fhnw.ch/de/die-fhnw/hochschulen/musik/schola-cantorum-basiliensis",
       "sub": [
