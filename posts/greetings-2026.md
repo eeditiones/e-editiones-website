@@ -1,13 +1,13 @@
 ---
-title: 2026 with e-editiones
-lead: Looking back at 2026
+title: 2026 wrapped
+lead: Looking back at 12 months of fruitful collaborations
 author: Magdalena Turska
 date: 2026-12-27
 tags:
   - e-editiones
 
-coverImage: eugenia-pankiv-bunting.jpg
-coverImageCredits: 'Photo by <a href="https://unsplash.com/@eugenivy_now?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Eugenia Pan&#39;kiv</a> on <a href="https://unsplash.com/photos/tartan-bunting-at-festive-market-stall-qGIUmWG0qMY?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Unsplash</a>'
+coverImage: laura-adai-tree.jpg
+coverImageCredits: 'Photo by <a href="https://unsplash.com/@lauraadaiphoto?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">laura adai</a> on <a href="https://unsplash.com/photos/decorated-christmas-tree-behind-glass-door-EfwqdP34zhA?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Unsplash</a>'
 ---
 
 
@@ -15,16 +15,18 @@ coverImageCredits: 'Photo by <a href="https://unsplash.com/@eugenivy_now?utm_sou
 
 We started with a bang in January, launching **Jinks** (TEI Publisher 10), which completely changed how editions are made and maintained.
 
+In May, inspiration struck for the **Open Processing Model**, which resonated so well with the community that the first release followed as early as September. It might have stolen some thunder from **TEI Publisher 11**, published on the very same day! 
+
 <a href="/posts/tei-publisher-10-0-0/">
     <figure class="right-margin">
         <img src="/img/tei-publisher-jinks-no-text.jpg" alt="Graffiti mural reading TEI Publisher introducing Jinks">
         <figcaption>TEI Publisher 10</figcaption>
     </figure>
-</a>
+</a> 
 
-In May, inspiration struck for the **Open Processing Model**, which resonated so well with the community that the first release followed as early as September. It might have stolen some thunder from **TEI Publisher 11**, published on the very same day! To bring Publisher back into its well-deserved limelight, we played around with a new take on **When the Wall Came Down**, rebooted just in time for the *Tag der Deutschen Einheit* (*German Unity Day*) on October 3rd.
+To bring Publisher back into its well-deserved limelight, we played around with a new take on **When the Wall Came Down**, rebooted just in time for the *Tag der Deutschen Einheit* (*German Unity Day*) on October 3rd.
 
-After a packed programme of community meetings, workshops and project talks, several minor releases, and with **a lot of shiny new features** in the pipeline, we can now sit back for a moment and enjoy the yuletide with a sense of accomplishment.
+After a packed programme of community meetings, workshops and project talks, several minor releases, and with **a lot of shiny new features** in the pipeline, we can now sit back for a moment and enjoy the Yuletide with a sense of accomplishment.
 
 ## TEI Publisher
 
@@ -65,13 +67,11 @@ After a packed programme of community meetings, workshops and project talks, sev
 
 ## New in the family
 
-The [`jinks-cli`](https://eeditiones.github.io/jinks-cli/) command-line tool has been extended and now provides everything you need to keep the file-system copy of your application in sync with the database. Devs (and coding agents) love it ([read more](https://teipublisher.org/doc/documentation.xml?id=development-workflow-local#development-workflow-local)).
+The [`jinks-cli`](https://eeditiones.github.io/jinks-cli/) is a command-line tool which now provides everything you need to keep the file-system copy of your application in sync with the database. Install a package in the database, run Jinks update or regenerate the ODDs and bring the changes back to the filesystem... Devs (and coding agents) love it ([read more](https://teipublisher.org/doc/documentation.xml?id=development-workflow-local#development-workflow-local)).
 
 [ODDity](https://open-vsx.org/extension/e-editiones/oddity) is a new extension for Visual Studio Code-based IDEs (Cursor, Antigravity, Windsurf, Kiro …), providing a graphical editor for ODDs — similar to the web-based editor in TEI Publisher.
 
-
 ## Project presentations
-
 
 <a href="/posts/community-meeting-corel2026/">
     <figure class="right-margin" style="clear: both;">
@@ -91,7 +91,7 @@ The [`jinks-cli`](https://eeditiones.github.io/jinks-cli/) command-line tool has
 * **15 September — [Open Processing Model launch](/posts/opm-save-the-date/).** First public look at OPM outputs and workflows. [Slides](/assets/slides/opm-20260915/opm-20260915.html) · [Recording](https://youtu.be/wMxXQBpD940)
 * **6 October — [Hands-on TEI Publisher 11](/posts/community-event-tei-publisher-11/).** Walkthrough of the new features, followed by a demonstration of the improved development workflow and skills for coding agents. [Recording](https://friprogramvarusyndikatet.tv/w/sYzA6STsT5fQusCj24xz3J)
 
-## Workshops and talks
+## In-person workshops and talks
 
 <a href="/posts/ests-2026-workshop/">
     <figure class="right-margin">
