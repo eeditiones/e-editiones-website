@@ -11,7 +11,7 @@ coverImageCredits: 'Photo by <a href="https://unsplash.com/@lauraadaiphoto?utm_s
 ---
 
 
-**We don't know yet if the 2026 was the hottest year on record, but it certainly was a great year for open source!**
+**We don't know yet if 2026 was the hottest year on record, but it certainly was a great year for open source!**
 
 We started with a bang in January, launching **Jinks** (TEI Publisher 10), which completely changed how editions are made and maintained.
 
@@ -49,7 +49,6 @@ After a packed programme of community meetings, workshops and project talks, sev
 
 * **2 October — [When the Wall Came Down](/posts/when-the-wall-came-down/).** Relaunch of a showcase edition of diplomatic documents from 1989–1990, rebuilt with TEI Publisher 11.
 * **18 November — [TEI Publisher 11.0.2](/posts/tei-publisher-1102/).** A maintenance release tightening several API endpoints against a tide of agentic incursions. Patch branches were also published for applications still based on TEI Publisher 8 and 9.
-* **23 December — [TEI Publisher 11.1.0](/posts/tei-publisher-11-1-0/).** New ODD editor supporting both schema and processing model editing, accompanied by a number of adjustments for better security defaults.
 
 ## Open Processing Model
 
