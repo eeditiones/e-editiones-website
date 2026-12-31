@@ -677,17 +677,32 @@
   </url>
   
   <url>
-    <loc>https://www.e-editiones.org/tags/conference/</loc>
-    <lastmod>2026-12-31</lastmod>
-  </url>
-  
-  <url>
     <loc>https://www.e-editiones.org/tags/e-editiones/</loc>
     <lastmod>2026-12-31</lastmod>
   </url>
   
   <url>
+    <loc>https://www.e-editiones.org/tags/conference/</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  
+  <url>
     <loc>https://www.e-editiones.org/tags/static/</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://www.e-editiones.org/tags/tei-publisher/</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://www.e-editiones.org/tags/release/</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://www.e-editiones.org/tags/annotations/</loc>
     <lastmod>2026-12-31</lastmod>
   </url>
   
@@ -722,26 +737,6 @@
   </url>
   
   <url>
-    <loc>https://www.e-editiones.org/tags/tei-publisher/</loc>
-    <lastmod>2026-12-31</lastmod>
-  </url>
-  
-  <url>
-    <loc>https://www.e-editiones.org/tags/exist-db/</loc>
-    <lastmod>2026-12-31</lastmod>
-  </url>
-  
-  <url>
-    <loc>https://www.e-editiones.org/tags/release/</loc>
-    <lastmod>2026-12-31</lastmod>
-  </url>
-  
-  <url>
-    <loc>https://www.e-editiones.org/tags/annotations/</loc>
-    <lastmod>2026-12-31</lastmod>
-  </url>
-  
-  <url>
     <loc>https://www.e-editiones.org/tags/feature/</loc>
     <lastmod>2026-12-31</lastmod>
   </url>
@@ -757,12 +752,17 @@
   </url>
   
   <url>
-    <loc>https://www.e-editiones.org/tags/talk/</loc>
+    <loc>https://www.e-editiones.org/tags/exist-db/</loc>
     <lastmod>2026-12-31</lastmod>
   </url>
   
   <url>
     <loc>https://www.e-editiones.org/tags/editions/</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://www.e-editiones.org/tags/talk/</loc>
     <lastmod>2026-12-31</lastmod>
   </url>
   
@@ -792,6 +792,16 @@
   </url>
   
   <url>
+    <loc>https://www.e-editiones.org/tags/report/</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://www.e-editiones.org/tags/best-practice/</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  
+  <url>
     <loc>https://www.e-editiones.org/tags/ukraine/</loc>
     <lastmod>2026-12-31</lastmod>
   </url>
@@ -807,12 +817,12 @@
   </url>
   
   <url>
-    <loc>https://www.e-editiones.org/tags/report/</loc>
+    <loc>https://www.e-editiones.org/tags/epidoc/</loc>
     <lastmod>2026-12-31</lastmod>
   </url>
   
   <url>
-    <loc>https://www.e-editiones.org/tags/best-practice/</loc>
+    <loc>https://www.e-editiones.org/tags/fore/</loc>
     <lastmod>2026-12-31</lastmod>
   </url>
   
@@ -828,21 +838,6 @@
   
   <url>
     <loc>https://www.e-editiones.org/tags/wordpress/</loc>
-    <lastmod>2026-12-31</lastmod>
-  </url>
-  
-  <url>
-    <loc>https://www.e-editiones.org/tags/epidoc/</loc>
-    <lastmod>2026-12-31</lastmod>
-  </url>
-  
-  <url>
-    <loc>https://www.e-editiones.org/tags/fore/</loc>
-    <lastmod>2026-12-31</lastmod>
-  </url>
-  
-  <url>
-    <loc>https://www.e-editiones.org/tags/announcement/</loc>
     <lastmod>2026-12-31</lastmod>
   </url>
   
@@ -863,6 +858,11 @@
   
   <url>
     <loc>https://www.e-editiones.org/tags/ner/</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://www.e-editiones.org/tags/announcement/</loc>
     <lastmod>2026-12-31</lastmod>
   </url>
   
@@ -902,12 +902,12 @@
   </url>
   
   <url>
-    <loc>https://www.e-editiones.org/tags/tei-vanilla/</loc>
+    <loc>https://www.e-editiones.org/tags/teiconf/</loc>
     <lastmod>2026-12-31</lastmod>
   </url>
   
   <url>
-    <loc>https://www.e-editiones.org/tags/teiconf/</loc>
+    <loc>https://www.e-editiones.org/tags/tei-vanilla/</loc>
     <lastmod>2026-12-31</lastmod>
   </url>
   

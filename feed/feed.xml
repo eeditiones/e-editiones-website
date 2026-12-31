@@ -17,7 +17,7 @@
 		<link href="https://www.e-editiones.org/posts/greetings-2026/"/>
 		<updated>2026-12-27T00:00:00Z</updated>
 		<id>https://www.e-editiones.org/posts/greetings-2026/</id>
-		<content type="html">&lt;p&gt;&lt;strong&gt;We don&#39;t know yet if the 2026 was the hottest year on record, but it certainly was a great year for open source!&lt;/strong&gt;&lt;/p&gt;
+		<content type="html">&lt;p&gt;&lt;strong&gt;We don&#39;t know yet if 2026 was the hottest year on record, but it certainly was a great year for open source!&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;We started with a bang in January, launching &lt;strong&gt;Jinks&lt;/strong&gt; (TEI Publisher 10), which completely changed how editions are made and maintained.&lt;/p&gt;
 &lt;p&gt;In May, inspiration struck for the &lt;strong&gt;Open Processing Model&lt;/strong&gt;, which resonated so well with the community that the first release followed as early as September. It might have stolen some thunder from &lt;strong&gt;TEI Publisher 11&lt;/strong&gt;, published on the very same day!&lt;/p&gt;
 &lt;a href=&quot;https://www.e-editiones.org/posts/tei-publisher-10-0-0/&quot;&gt;
@@ -48,7 +48,6 @@
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;2 October — &lt;a href=&quot;https://www.e-editiones.org/posts/when-the-wall-came-down/&quot;&gt;When the Wall Came Down&lt;/a&gt;.&lt;/strong&gt; Relaunch of a showcase edition of diplomatic documents from 1989–1990, rebuilt with TEI Publisher 11.&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;18 November — &lt;a href=&quot;https://www.e-editiones.org/posts/tei-publisher-1102/&quot;&gt;TEI Publisher 11.0.2&lt;/a&gt;.&lt;/strong&gt; A maintenance release tightening several API endpoints against a tide of agentic incursions. Patch branches were also published for applications still based on TEI Publisher 8 and 9.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;23 December — &lt;a href=&quot;https://www.e-editiones.org/posts/tei-publisher-11-1-0/&quot;&gt;TEI Publisher 11.1.0&lt;/a&gt;.&lt;/strong&gt; New ODD editor supporting both schema and processing model editing, accompanied by a number of adjustments for better security defaults.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h2 id=&quot;open-processing-model&quot; tabindex=&quot;-1&quot;&gt;Open Processing Model&lt;/h2&gt;
 &lt;a href=&quot;https://www.e-editiones.org/posts/opm-release-0.10/&quot;&gt;
