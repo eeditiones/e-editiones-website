@@ -2,7 +2,7 @@
 title: TEI Publisher 11.1.0
 lead: Minor release with a new ODD editor – new interface for schema and processing models customization
 author: Magdalena Turska
-date: 2026-12-23
+date: 2027-01-02
 tags:
   - tei-publisher
   - release
@@ -11,6 +11,10 @@ coverImageCredits: 'Photo by <a href="https://unsplash.com/@eugenivy_now?utm_sou
 ---
 
 This minor release is a first taste of multiple new features we are currently working on. The new ODD editor component not only replaces the previous version dating back to 2018, but also introduces the support for schema editing with an intuitive graphic interface. 
+
+An overhaul of the configuration defaults was provided in line with the recent eXist-db recommendations. A number of smaller fixes and optimizations was also included.
+
+## New ODD interface with schema editing
 
 For ODDs that include both processing models and schema customizations it can be difficult to follow the XML source – the new editor allows switching between the `Processing` and `Schema` tabs with ease, providing an intuitive overview at a glance. We are sure this feature will be useful not only for developers but also for didactic purposes.
 
@@ -89,17 +93,23 @@ For ODDs that include both processing models and schema customizations it can be
   </div>
 </div>
 
+## Compatibility note
+
+We recommend upgrading eXist to the recently released version 6.4.2 and observing the [best practice](https://exist-db.org/exist/apps/doc/security-defaults) for running eXist in production.
+
 Applications created with this new version will accept Roaster lines 1.x.x and 2.x.x and benefit from compatibility adjustments for eXist-db 7.x.x.
 
-Application controllers now by default reject REST server parameters (_query, _xpath, _xsl, _source) and limit forwards of stored resources to read methods (GET/HEAD/OPTIONS). Docker images apply the hardened eXist configuration: REST directory listing hidden, XQuery and XUpdate submission disabled, RESTXQ off. 
+Application controllers now have more constrained default behaviour: reject certain REST server parameters and limit forwards of stored resources to read methods (GET/HEAD/OPTIONS). Docker images apply the hardened eXist configuration: REST directory listing hidden, XQuery and XUpdate submission disabled, RESTXQ off. 
 
 We strongly recommend keeping your applications updated in line with the TEI Publisher/Jinks releases. With the Jinks application manager this should be an entirely straightforward task. If you're still running an earlier TEI Publisher codebase, please apply relevant patches manually. 
 
-A number of smaller fixes and optimizations was also included.
+## Overlap with OPM
 
-## Support e-editiones
+The ODD editing feature is reusing components developed for the OPM, another e-editiones initiative. The two development efforts are conceptually siblings, and OPM and TEI Publisher can be used in parallel, or to complement each other.
 
-The ODD editing feature is reusing components developed for the OPM, another e-editiones initiative. Multiple patches and fixes were generously provided by volunteers. 
+## Support
+
+Multiple patches and fixes were generously provided by volunteers. Our heartfelt thanks go to eXist-db's core development team.
 
 Please note that e-editiones is a non-profit association, relying on membership to support our initiatives in providing new features, and maintaining the software. Please consider [becoming a member](/pages/how-to-become-a-member/).
 
